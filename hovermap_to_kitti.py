@@ -15,7 +15,7 @@ def parse_args():
     parser.add_argument(
         "hovermap_path",
         type=str,
-        help="Path to the Hovermap output directory (contains trajectory & pointcloud)."
+        help="Path to the Hovermap output directory (the path to the first-level Output folder is sufficient)."
     )
     parser.add_argument(
         "outputpath",
